@@ -1,0 +1,49 @@
+# conda env create -f environment.yml && conda activate tmem220
+name: tmem220
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5
+  # CRAN
+  - r-data.table
+  - r-ggplot2
+  - r-ggrastr
+  - r-httr
+  - r-jsonlite
+  - r-matrix
+  - r-maxstat
+  - r-metafor
+  - r-msigdbr
+  - r-openxlsx
+  - r-patchwork
+  - r-proc
+  - r-ragg
+  - r-readxl
+  - r-rvg
+  - r-survival
+  - r-ucscxenatools
+  # Bioconductor
+  - bioconductor-affy
+  - bioconductor-affyio
+  - bioconductor-biobase
+  - bioconductor-fgsea
+  - bioconductor-frma
+  - bioconductor-geoquery
+  - bioconductor-gsva
+  - bioconductor-hgu133plus2cdf
+  - bioconductor-hgu133plus2frmavecs
+  - bioconductor-illuminahumanmethylation450kanno.ilmn12.hg19
+  - bioconductor-limma
+  - bioconductor-org.hs.eg.db
+  - bioconductor-rhdf5
+  - bioconductor-summarizedexperiment
+  # Python
+  - python>=3.12
+  - matplotlib
+  - numpy
+  - pandas
+  - scipy
+# Only for scripts/original/05_coexpression_TME.R, installed from inside R:
+#   install.packages("estimate", repos = "http://r-forge.r-project.org", dependencies = TRUE)
+#   remotes::install_github("ebecht/MCPcounter", subdir = "Source")
